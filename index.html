@@ -1,0 +1,195 @@
+
+<div class="site">
+
+  <header class="header">
+    <a class="logo" href="#" onclick="showPage('accueil')">REBOOT<span> GAMING</span></a>
+    <nav>
+      <button onclick="showPage('accueil')">Accueil</button>
+      <button onclick="showPage('boutique')">Boutique</button>
+      <button onclick="showPage('configurateur')">Configurateur</button>
+      <button onclick="showPage('contact')">Contact</button>
+      <button class="cart-button" onclick="showPage('panier')">🛒 Panier <b id="cart-count">0</b></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ACCUEIL -->
+    <section id="accueil" class="page active">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="tag">⚡ LE GAMING À PRIX RÉDUIT</div>
+          <h1>TON PROCHAIN PC<br><span>COMMENCE ICI.</span></h1>
+          <p>Découvre nos PC gaming d'occasion, sélectionnés pour te faire jouer sans exploser ton budget.</p>
+          <button class="main-button" onclick="showPage('boutique')">DÉCOUVRIR LA BOUTIQUE →</button>
+          
+        </div>
+        <div class="hero-visual">
+          <div class="pc-glow"></div>
+          <div class="pc-case">
+            <div class="pc-glass">
+              <div class="fan fan1"></div>
+              <div class="fan fan2"></div>
+              <div class="fan fan3"></div>
+              <div class="gpu-light"></div>
+            </div>
+            <div class="pc-front"></div>
+          </div>
+          <div class="hero-caption">REBOOT GAMING // RGB EDITION</div>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="feature"><span>⚡</span><h3>Prix accessibles</h3><p>Le gaming sans se ruiner.</p></div>
+        <div class="feature"><span>🖥️</span><h3>PC gaming</h3><p>Des configurations adaptées.</p></div>
+        <div class="feature"><span>🎮</span><h3>Pour jouer</h3><p>Prépare ton prochain setup.</p></div>
+      </div>
+
+      <div class="section-heading">
+        <span>NOS SÉLECTIONS</span>
+        <h2>LES PC DU MOMENT</h2>
+      </div>
+      <div id="home-products" class="product-grid"></div>
+      <button class="main-button center-button" onclick="showPage('boutique')">VOIR TOUS LES PC →</button>
+    </section>
+
+    <!-- BOUTIQUE -->
+    <section id="boutique" class="page">
+      <div class="page-heading">
+        <span>REBOOT GAMING STORE</span>
+        <h1>NOTRE <span>BOUTIQUE</span></h1>
+        <p>Choisis ton prochain PC gaming.</p>
+      </div>
+      <div id="shop-products" class="product-grid"></div>
+<div id="product-details" class="product-details" style="display:none;"></div>
+    </section>
+
+    <!-- CONFIGURATEUR -->
+    
+<div class="builder-options">
+<section id="configurateur" class="page">
+<div class="builder-summary">
+  <div class="builder-icon">🖥️</div>
+  <h2>TA CONFIGURATION</h2>
+  <p>Prix estimé de ta machine :</p>
+
+  <div id="builder-price" class="builder-price">
+    475 €
+  </div>
+
+  <p class="small-note">Configuration de démonstration.</p>
+
+  <button id="add-config" class="main-button">
+    AJOUTER AU PANIER
+  </button>
+</div>
+  <label>Processeur</label>
+ 
+<select id="cpu">
+  <option value="90">Ryzen 5 3600 - 90 €</option>
+  <option value="130">Ryzen 5 5600 - 130 €</option>
+  <option value="200">Ryzen 7 5700X - 200 €</option>
+  <option value="220">Intel Core i7 - 220 €</option>
+  <option value="180">Ryzen 5 7600 - 185 €</option>
+  <option value="280">Ryzen 7 7700 - 200 €</option>
+</select>
+
+
+  <label>Carte mère</label>
+  <select id="motherboard">
+    <option value="60">AM4 B450 - 60 €</option>
+    <option value="90">AM4 B550 - 90 €</option>
+    <option value="120">AM5 B650 - 140 €</option>
+    <option value="100">Asus Tuf B460 LGA 1200 - 140 €</option>
+  </select>
+
+  <label>Carte graphique</label>
+  <select id="gpu">
+    <option value="135">GTX 1660 - 135 €</option>
+    <option value="250">RTX 3060 - 250 €</option>
+    <option value="350">RTX 3070 - 350 €</option>
+    <option value="450">RTX 3080 - 450 €</option>
+  </select>
+
+  <label>Mémoire RAM</label>
+  <select id="ram">
+    <option value="70">16 Go DDR4 - 70 €</option>
+    <option value="150">32 Go DDR4 - 150 €</option>
+    <option value="300">16 Go DDR5 - 300 €</option>
+    <option value="500">32 Go DDR5 - 500 €</option>
+  </select>
+    <option value="60">SSD 500 Go - 60 €</option>
+    <option value="130">SSD 1 To - 130 €</option>
+    <option value="200">SSD 2 To - 200 €</option>
+  </select>
+
+  <label>Refroidissement</label>
+  <select id="cooling">
+    <option value="25">Ventirad classique - 25 €</option>
+    <option value="45">Ventirad RGB - 45 €</option>
+    <option value="70">Watercooling 240 mm - 70 €</option>
+    <option value="100">Watercooling 360 mm - 100 €</option>
+  </select>
+
+  <label>Alimentation</label>
+  <select id="psu">
+    <option value="35">550 W - 35 €</option>
+    <option value="55">650 W - 55 €</option>
+    <option value="75">750 W - 75 €</option>
+    <option value="90">850 W - 90 €</option>
+  </select>
+
+  <label>Boîtier</label>
+  <select id="case">
+    <option value="60">Boîtier noir - 60 €</option>
+    <option value="65">Boîtier blanc RGB - 65 €</option>
+    <option value="90">Boîtier aquarium - 90 €</option>
+  </select>
+    <div id="compatibility-message"
+    </section>
+   class="compatibility-message"></div>
+</div>
+<div id="compatibility-message"></div>
+
+    <!-- PANIER -->
+    <section id="panier" class="page">
+      <div class="page-heading">
+        <span>TON SHOPPING</span>
+        <h1>TON <span>PANIER</span></h1>
+      </div>
+      <div class="cart-container">
+        <div id="cart-items"></div>
+        <div class="cart-total">
+          <h2>TOTAL</h2>
+          <div id="cart-total">0 €</div>
+          <button class="main-button" onclick="checkout()">VALIDER MON PANIER</button>
+          <p class="small-note">Démo : aucune commande ni aucun paiement réel.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page">
+      <div class="page-heading">
+        <span>UNE QUESTION ?</span>
+        <h1>CONTACTE <span>NOUS</span></h1>
+        <p>Une question sur un PC ou une configuration ?</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label>Ton nom</label>
+        <input type="text" id="contact-name" placeholder="Ton nom" required>
+        <label>Ton adresse e-mail</label>
+        <input type="email" id="contact-email" placeholder="ton@email.com" required>
+        <label>Ton message</label>
+        <textarea id="contact-message" placeholder="Écris ton message..." required></textarea>
+        <button class="main-button" type="submit">ENVOYER</button>
+        <p id="contact-feedback"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#" onclick="showPage('accueil')">REBOOT<span> GAMING</span></a>
+    <p>© 2026 REBOOT GAMING — Site de démonstration.</p>
+  </footer>
+
+</div>
