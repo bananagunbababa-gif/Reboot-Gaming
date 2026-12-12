@@ -1,8 +1,16 @@
-
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REBOOT GAMING</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 <div class="site">
 
   <header class="header">
-    <a class="logo" href="#" onclick="showPage('accueil')">REBOOT<span> GAMING</span></a>
+  <a class="logo" href="#" onclick="showPage('accueil')">REBOOT<span> GAMING</span></a>
     <nav>
       <button onclick="showPage('accueil')">Accueil</button>
       <button onclick="showPage('boutique')">Boutique</button>
@@ -10,7 +18,7 @@
       <button onclick="showPage('contact')">Contact</button>
       <button class="cart-button" onclick="showPage('panier')">🛒 Panier <b id="cart-count">0</b></button>
     </nav>
-  </header>
+  </header> 
 
   <main>
     <!-- ACCUEIL -->
@@ -65,8 +73,8 @@
 
     <!-- CONFIGURATEUR -->
     
-<div class="builder-options">
 <section id="configurateur" class="page">
+<div class="builder-options">
 <div class="builder-summary">
   <div class="builder-icon">🖥️</div>
   <h2>TA CONFIGURATION</h2>
@@ -115,12 +123,15 @@
     <option value="70">16 Go DDR4 - 70 €</option>
     <option value="150">32 Go DDR4 - 150 €</option>
     <option value="300">16 Go DDR5 - 300 €</option>
-    <option value="500">32 Go DDR5 - 500 €</option>
-  </select>
-    <option value="60">SSD 500 Go - 60 €</option>
-    <option value="130">SSD 1 To - 130 €</option>
-    <option value="200">SSD 2 To - 200 €</option>
-  </select>
+      <option value="500">32 Go DDR5 - 500 €</option>
+</select>
+
+<label>Stockage</label>
+<select id="storage">
+  <option value="60">SSD 500 Go - 60 €</option>
+  <option value="130">SSD 1 To - 130 €</option>
+  <option value="200">SSD 2 To - 200 €</option>
+</select>
 
   <label>Refroidissement</label>
   <select id="cooling">
@@ -144,11 +155,9 @@
     <option value="65">Boîtier blanc RGB - 65 €</option>
     <option value="90">Boîtier aquarium - 90 €</option>
   </select>
-    <div id="compatibility-message"
-    </section>
-   class="compatibility-message"></div>
+   <div id="compatibility-message" class="compatibility-message"></div>
 </div>
-<div id="compatibility-message"></div>
+</section>
 
     <!-- PANIER -->
     <section id="panier" class="page">
@@ -193,3 +202,7 @@
   </footer>
 
 </div>
+  
+<script src="script.js"></script>
+</body>
+</html>
